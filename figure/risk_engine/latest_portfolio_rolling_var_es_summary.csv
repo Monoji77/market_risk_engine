@@ -1,4 +1,4 @@
 Date,Entity Type,Name,"Rolling VaR (95%, 252D)","Rolling ES (95%, 252D)"
-2026-12-18,Portfolio,Equal Weighted Portfolio,0.024132138155727983,0.03448853326171887
-2026-12-18,Portfolio,Long-only Global Minimum Variance Portfolio,0.02191529214860763,0.030609289353727667
-2026-12-18,Portfolio,Long-only Tangency Portfolio,0.028031950242568437,0.0446578942890244
+2026-12-18,Portfolio,Equal Weighted Portfolio,0.02413211244402826,0.034488532218687314
+2026-12-18,Portfolio,Long-only Global Minimum Variance Portfolio,0.02191522593460272,0.030609273158993183
+2026-12-18,Portfolio,Long-only Tangency Portfolio,0.028031988907802646,0.044657939428687
