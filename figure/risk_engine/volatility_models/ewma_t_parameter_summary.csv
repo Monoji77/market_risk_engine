@@ -1,4 +1,4 @@
 Portfolio,Model,EWMA Lambda,Estimated nu,Number of Residuals Used,Estimation Status
-Equal Weighted Portfolio,EWMA-t,0.94,7.406161149476293,1926,Estimated successfully.
-Long-only Global Minimum Variance Portfolio,EWMA-t,0.94,7.187621120494646,1926,Estimated successfully.
-Long-only Tangency Portfolio,EWMA-t,0.94,6.6375811990345035,1926,Estimated successfully.
+Equal Weighted Portfolio,EWMA-t,0.94,7.406161125833564,1926,Estimated successfully.
+Long-only Global Minimum Variance Portfolio,EWMA-t,0.94,7.187622111391741,1926,Estimated successfully.
+Long-only Tangency Portfolio,EWMA-t,0.94,6.63758119969313,1926,Estimated successfully.
