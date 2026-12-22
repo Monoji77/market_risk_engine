@@ -4,14 +4,14 @@ Extreme single-day tech crash,Deterministic,1D,Equal Weighted Portfolio,AAPL,0.2
 Extreme single-day tech crash,Deterministic,1D,Equal Weighted Portfolio,AMZN,0.2,-0.1,-0.020000000000000004,0.020000000000000004,0.18181818181818182
 Extreme single-day tech crash,Deterministic,1D,Equal Weighted Portfolio,GOOG,0.2,-0.1,-0.020000000000000004,0.020000000000000004,0.18181818181818182
 Extreme single-day tech crash,Deterministic,1D,Equal Weighted Portfolio,MSFT,0.2,-0.1,-0.020000000000000004,0.020000000000000004,0.18181818181818182
-Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,MSFT,0.355831495925747,-0.1,-0.0355831495925747,0.0355831495925747,0.355831495925747
-Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AAPL,0.3001738257879151,-0.1,-0.030017382578791513,0.030017382578791513,0.3001738257879151
-Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,GOOG,0.2633777251446271,-0.1,-0.02633777251446271,0.02633777251446271,0.2633777251446271
-Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AMZN,0.08061695314171086,-0.1,-0.008061695314171086,0.008061695314171086,0.08061695314171086
+Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,MSFT,0.35583144918783605,-0.1,-0.03558314491878361,0.03558314491878361,0.35583144918783605
+Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AAPL,0.3001742232902318,-0.1,-0.030017422329023182,0.030017422329023182,0.3001742232902318
+Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,GOOG,0.26337710828211863,-0.1,-0.026337710828211864,0.026337710828211864,0.26337710828211863
+Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AMZN,0.08061721923981365,-0.1,-0.008061721923981365,0.008061721923981365,0.08061721923981365
 Extreme single-day tech crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,NVDA,0.0,-0.15,-0.0,0.0,0.0
-Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,NVDA,0.5752644775986847,-0.15,-0.08628967163980271,0.08628967163980271,0.6701422117254835
-Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,AAPL,0.38715756668994483,-0.1,-0.03871575666899449,0.03871575666899449,0.3006740240139929
-Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,MSFT,0.037577955711370466,-0.1,-0.003757795571137047,0.003757795571137047,0.029183764260523784
+Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,NVDA,0.5752644813930095,-0.15,-0.08628967220895141,0.08628967220895141,0.6701422151582325
+Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,AAPL,0.38715674643301434,-0.1,-0.03871567464330144,0.03871567464330144,0.3006733865436562
+Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,MSFT,0.03757877217397635,-0.1,-0.0037578772173976352,0.0037578772173976352,0.029184398298111328
 Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,AMZN,0.0,-0.1,-0.0,0.0,0.0
 Extreme single-day tech crash,Deterministic,1D,Long-only Tangency Portfolio,GOOG,0.0,-0.1,-0.0,0.0,0.0
 Market-wide selloff,Deterministic,1D,Equal Weighted Portfolio,AAPL,0.2,-0.05,-0.010000000000000002,0.010000000000000002,0.2
@@ -19,14 +19,14 @@ Market-wide selloff,Deterministic,1D,Equal Weighted Portfolio,AMZN,0.2,-0.05,-0.
 Market-wide selloff,Deterministic,1D,Equal Weighted Portfolio,GOOG,0.2,-0.05,-0.010000000000000002,0.010000000000000002,0.2
 Market-wide selloff,Deterministic,1D,Equal Weighted Portfolio,MSFT,0.2,-0.05,-0.010000000000000002,0.010000000000000002,0.2
 Market-wide selloff,Deterministic,1D,Equal Weighted Portfolio,NVDA,0.2,-0.05,-0.010000000000000002,0.010000000000000002,0.2
-Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,MSFT,0.355831495925747,-0.05,-0.01779157479628735,0.01779157479628735,0.355831495925747
-Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AAPL,0.3001738257879151,-0.05,-0.015008691289395757,0.015008691289395757,0.3001738257879151
-Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,GOOG,0.2633777251446271,-0.05,-0.013168886257231355,0.013168886257231355,0.2633777251446271
-Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AMZN,0.08061695314171086,-0.05,-0.004030847657085543,0.004030847657085543,0.08061695314171086
+Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,MSFT,0.35583144918783605,-0.05,-0.017791572459391804,0.017791572459391804,0.35583144918783605
+Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AAPL,0.3001742232902318,-0.05,-0.015008711164511591,0.015008711164511591,0.3001742232902318
+Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,GOOG,0.26337710828211863,-0.05,-0.013168855414105932,0.013168855414105932,0.26337710828211863
+Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AMZN,0.08061721923981365,-0.05,-0.004030860961990682,0.004030860961990682,0.08061721923981365
 Market-wide selloff,Deterministic,1D,Long-only Global Minimum Variance Portfolio,NVDA,0.0,-0.05,-0.0,0.0,0.0
-Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,NVDA,0.5752644775986847,-0.05,-0.028763223879934238,0.028763223879934238,0.5752644775986846
-Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,AAPL,0.38715756668994483,-0.05,-0.019357878334497244,0.019357878334497244,0.38715756668994483
-Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,MSFT,0.037577955711370466,-0.05,-0.0018788977855685235,0.0018788977855685235,0.03757795571137046
+Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,NVDA,0.5752644813930095,-0.05,-0.028763224069650473,0.028763224069650473,0.5752644813930093
+Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,AAPL,0.38715674643301434,-0.05,-0.01935783732165072,0.01935783732165072,0.3871567464330143
+Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,MSFT,0.03757877217397635,-0.05,-0.0018789386086988176,0.0018789386086988176,0.037578772173976344
 Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,AMZN,0.0,-0.05,-0.0,0.0,0.0
 Market-wide selloff,Deterministic,1D,Long-only Tangency Portfolio,GOOG,0.0,-0.05,-0.0,0.0,0.0
 NVDA-specific crash,Deterministic,1D,Equal Weighted Portfolio,NVDA,0.2,-0.15,-0.03,0.03,0.5555555555555556
@@ -34,13 +34,13 @@ NVDA-specific crash,Deterministic,1D,Equal Weighted Portfolio,AAPL,0.2,-0.03,-0.
 NVDA-specific crash,Deterministic,1D,Equal Weighted Portfolio,AMZN,0.2,-0.03,-0.006,0.006,0.11111111111111113
 NVDA-specific crash,Deterministic,1D,Equal Weighted Portfolio,GOOG,0.2,-0.03,-0.006,0.006,0.11111111111111113
 NVDA-specific crash,Deterministic,1D,Equal Weighted Portfolio,MSFT,0.2,-0.03,-0.006,0.006,0.11111111111111113
-NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,MSFT,0.355831495925747,-0.03,-0.010674944877772409,0.010674944877772409,0.3558314959257469
-NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AAPL,0.3001738257879151,-0.03,-0.009005214773637454,0.009005214773637454,0.30017382578791507
-NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,GOOG,0.2633777251446271,-0.03,-0.007901331754338813,0.007901331754338813,0.2633777251446271
-NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AMZN,0.08061695314171086,-0.03,-0.0024185085942513254,0.0024185085942513254,0.08061695314171084
+NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,MSFT,0.35583144918783605,-0.03,-0.010674943475635081,0.010674943475635081,0.355831449187836
+NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AAPL,0.3001742232902318,-0.03,-0.009005226698706953,0.009005226698706953,0.30017422329023175
+NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,GOOG,0.26337710828211863,-0.03,-0.007901313248463559,0.007901313248463559,0.26337710828211863
+NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,AMZN,0.08061721923981365,-0.03,-0.0024185165771944094,0.0024185165771944094,0.08061721923981365
 NVDA-specific crash,Deterministic,1D,Long-only Global Minimum Variance Portfolio,NVDA,0.0,-0.15,-0.0,0.0,0.0
-NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,NVDA,0.5752644775986847,-0.15,-0.08628967163980271,0.08628967163980271,0.8713335137006046
-NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,AAPL,0.38715756668994483,-0.03,-0.011614727000698344,0.011614727000698344,0.11728287633816417
-NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,MSFT,0.037577955711370466,-0.03,-0.0011273386713411139,0.0011273386713411139,0.011383609961231158
+NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,NVDA,0.5752644813930095,-0.15,-0.08628967220895141,0.08628967220895141,0.8713335154416023
+NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,AAPL,0.38715674643301434,-0.03,-0.01161470239299043,0.01161470239299043,0.11728262731588517
+NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,MSFT,0.03757877217397635,-0.03,-0.0011273631652192904,0.0011273631652192904,0.011383857242512445
 NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,AMZN,0.0,-0.03,-0.0,0.0,0.0
 NVDA-specific crash,Deterministic,1D,Long-only Tangency Portfolio,GOOG,0.0,-0.03,-0.0,0.0,0.0
