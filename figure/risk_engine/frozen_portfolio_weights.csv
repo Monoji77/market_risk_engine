@@ -4,13 +4,13 @@ Equal Weighted Portfolio,GOOG,0.2
 Equal Weighted Portfolio,NVDA,0.2
 Equal Weighted Portfolio,MSFT,0.2
 Equal Weighted Portfolio,AMZN,0.2
-Long-only Global Minimum Variance Portfolio,AAPL,0.3001742232902318
-Long-only Global Minimum Variance Portfolio,GOOG,0.26337710828211863
+Long-only Global Minimum Variance Portfolio,AAPL,0.3001735412472923
+Long-only Global Minimum Variance Portfolio,GOOG,0.2633781459842876
 Long-only Global Minimum Variance Portfolio,NVDA,0.0
-Long-only Global Minimum Variance Portfolio,MSFT,0.35583144918783605
-Long-only Global Minimum Variance Portfolio,AMZN,0.08061721923981365
-Long-only Tangency Portfolio,AAPL,0.38715674643301434
+Long-only Global Minimum Variance Portfolio,MSFT,0.35583141597496715
+Long-only Global Minimum Variance Portfolio,AMZN,0.080616896793453
+Long-only Tangency Portfolio,AAPL,0.38715713848281497
 Long-only Tangency Portfolio,GOOG,0.0
-Long-only Tangency Portfolio,NVDA,0.5752644813930095
-Long-only Tangency Portfolio,MSFT,0.03757877217397635
+Long-only Tangency Portfolio,NVDA,0.575264929889148
+Long-only Tangency Portfolio,MSFT,0.037577931628037076
 Long-only Tangency Portfolio,AMZN,0.0
