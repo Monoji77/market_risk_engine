@@ -1,16 +1,16 @@
 Portfolio,Ticker,Weight,Percentage Contribution to Risk,Risk Contribution Minus Weight,Risk Concentration Flag
-Equal Weighted Portfolio,AAPL,0.2,0.09146300297389927,-0.10853699702610074,Low risk contribution relative to weight
-Equal Weighted Portfolio,GOOG,0.2,0.20274479829146683,0.0027447982914668156,Broadly aligned with weight
-Equal Weighted Portfolio,NVDA,0.2,0.3155428321559222,0.1155428321559222,High risk contribution relative to weight
-Equal Weighted Portfolio,MSFT,0.2,0.18164788003371163,-0.018352119966288383,Broadly aligned with weight
-Equal Weighted Portfolio,AMZN,0.2,0.2086014865449999,0.008601486544999898,Broadly aligned with weight
-Long-only Global Minimum Variance Portfolio,AAPL,0.3001735412472923,0.19714770064820283,-0.10302584059908945,Low risk contribution relative to weight
-Long-only Global Minimum Variance Portfolio,GOOG,0.2633781459842876,0.2771345905178523,0.013756444533564671,Broadly aligned with weight
+Equal Weighted Portfolio,AAPL,0.2,0.09163725547486404,-0.10836274452513597,Low risk contribution relative to weight
+Equal Weighted Portfolio,GOOG,0.2,0.20270269614381384,0.0027026961438138264,Broadly aligned with weight
+Equal Weighted Portfolio,NVDA,0.2,0.31479014710886993,0.11479014710886992,High risk contribution relative to weight
+Equal Weighted Portfolio,MSFT,0.2,0.18207626345084774,-0.017923736549152275,Broadly aligned with weight
+Equal Weighted Portfolio,AMZN,0.2,0.2087936378216046,0.008793637821604583,Broadly aligned with weight
+Long-only Global Minimum Variance Portfolio,AAPL,0.3001746454770628,0.19719352550401517,-0.10298111997304762,Low risk contribution relative to weight
+Long-only Global Minimum Variance Portfolio,GOOG,0.26337830476415275,0.2769855856045686,0.013607280840415847,Broadly aligned with weight
 Long-only Global Minimum Variance Portfolio,NVDA,0.0,0.0,0.0,Broadly aligned with weight
-Long-only Global Minimum Variance Portfolio,MSFT,0.35583141597496715,0.44128093514535965,0.08544951917039251,Broadly aligned with weight
-Long-only Global Minimum Variance Portfolio,AMZN,0.080616896793453,0.08443677368858504,0.0038198768951320378,Broadly aligned with weight
-Long-only Tangency Portfolio,AAPL,0.38715713848281497,0.12678894550194497,-0.26036819298087,Low risk contribution relative to weight
+Long-only Global Minimum Variance Portfolio,MSFT,0.3558299939749639,0.4414329583657108,0.08560296439074688,Broadly aligned with weight
+Long-only Global Minimum Variance Portfolio,AMZN,0.0806170557838207,0.08438793052570526,0.003770874741884561,Broadly aligned with weight
+Long-only Tangency Portfolio,AAPL,0.3871578865449572,0.12724651242337637,-0.25991137412158083,Low risk contribution relative to weight
 Long-only Tangency Portfolio,GOOG,0.0,0.0,0.0,Broadly aligned with weight
-Long-only Tangency Portfolio,NVDA,0.575264929889148,0.8611633106435179,0.2858983807543699,High risk contribution relative to weight
-Long-only Tangency Portfolio,MSFT,0.037577931628037076,0.012047743854537074,-0.025530187773500003,Broadly aligned with weight
+Long-only Tangency Portfolio,NVDA,0.5752655536715937,0.8606279300934429,0.28536237642184914,High risk contribution relative to weight
+Long-only Tangency Portfolio,MSFT,0.03757655978344918,0.01212555748318096,-0.025451002300268224,Broadly aligned with weight
 Long-only Tangency Portfolio,AMZN,0.0,0.0,0.0,Broadly aligned with weight
